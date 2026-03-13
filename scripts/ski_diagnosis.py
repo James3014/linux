@@ -5,7 +5,7 @@ import subprocess
 import re
 import argparse
 
-SEARCH_BIN = "/Users/jameschen/Downloads/obsidian/知識庫/01_Operations/scripts/brain_search_v2.py"
+SEARCH_BIN = "/Users/jameschen/Downloads/Muse-Nexus/scripts/brain_search_v2.py"
 OPENCLAW_BIN = "/Users/jameschen/.npm-global/bin/openclaw"
 
 

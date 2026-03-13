@@ -7,7 +7,7 @@ import os
 import random
 from datetime import datetime
 
-SEARCH_BIN = "/Users/jameschen/Downloads/obsidian/知識庫/01_Operations/scripts/brain_search_v2.py"
+SEARCH_BIN = "/Users/jameschen/Downloads/Muse-Nexus/scripts/brain_search_v2.py"
 OPENCLAW_BIN = "/Users/jameschen/.npm-global/bin/openclaw"
 OUTPUT_DIR = "/Users/jameschen/Downloads/obsidian/知識庫/06_Synthesized_Insights"
 DREAM_LOG = "/Users/jameschen/Downloads/obsidian/知識庫/01_Operations/LAST_DREAM.json"
